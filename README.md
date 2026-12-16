@@ -80,18 +80,7 @@ The `root` div is the mounting point for the React application. `src/main.jsx` s
 ### Q3. Why should `node_modules` not be committed to Git, and how does another developer recreate it?
 `node_modules` can contain thousands of files, is large, and can vary by operating system or environment. It is generated from the dependency information in `package.json` (and, when present, the lock file). Another developer clones the repository and runs `npm install` to download the required packages. The `.gitignore` file excludes `node_modules` from Git.
 
-## Screenshots to add before submission
-Create a folder named `screenshots/` and add:
-1. `dev-server.png` – browser showing the running KitchenSpace landing page.
-2. `project-folder.png` – VS Code or Finder showing the project folder tree.
-3. `build-output.png` – terminal showing `npm run build` completed successfully and the `dist/` folder.
 
-Insert them in this README if your faculty expects the images embedded:
-```md
-![Running landing page](screenshots/dev-server.png)
-![Project folder](screenshots/project-folder.png)
-![Production build](screenshots/build-output.png)
-```
 ## Project Structure:
 File	                                  Explanation
 package.json	         Contains project details, dependencies and scripts.
@@ -110,7 +99,7 @@ git init
 git add .
 git commit -m "Complete Case Study 53 React Vite landing page"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git remote add origin https://github.com/AditeeS13/Kitchen-Space.git
 git push -u origin main
 ```
 Create a **public** GitHub repository first, then replace the example remote URL with your actual repository URL. Submit that public link in LISA.
